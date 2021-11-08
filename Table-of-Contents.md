@@ -5,8 +5,7 @@
         * Home Page
         * Login Page
         * Sign Up Page
-        * Campus Recruitments
-        * OFF Campus Recruitments
+        * Career Page
         * About Us Page
 
 
