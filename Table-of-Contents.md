@@ -2,11 +2,11 @@
 
 * Screens of Our website:
         
-        * Home Page
         * Login Page
         * Sign Up Page
-        * Career Page
+        * Home Page
         * About Us Page
+        * Career Page
 
 
 
